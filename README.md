@@ -3,7 +3,6 @@
 **Software Engineering · AI Agents · Open Source**
 
 Information Security undergraduate at **Hainan University**.  
-Incoming Master's student at **Xidian University (2027)**.
 
 I work primarily with **Java / Spring AI, Coding Agent runtimes, LLM evaluation, and developer tooling**, building reliable AI systems and software engineering infrastructure.
 
