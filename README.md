@@ -32,15 +32,10 @@ The project provides a frozen deterministic benchmark and an offline-validated L
 
 ## Open Source Contributions
 
-Selected contributions merged upstream:
+| Project | Engineering Focus |
+| --- | --- |
+| [LangChain4j](https://github.com/aravelo7/OpenSource-Portfolio#langchain4j) | Agent Runtime & MCP Integration |
+| [Spring AI Alibaba](https://github.com/aravelo7/OpenSource-Portfolio#spring-ai-alibaba) | Graph Runtime & Streaming Reliability |
+| [MaxKB](https://github.com/aravelo7/OpenSource-Portfolio#maxkb) | AI Application Security |
 
-- **LangChain4j**
-  - [#6497](https://github.com/langchain4j/langchain4j/pull/6497) — Preserve dotted parameter names in MCP headers.
-  - [#6116](https://github.com/langchain4j/langchain4j/pull/6116) — Fix failed agent execution finalization with asynchronous sibling completion.
-
-- **Spring AI Alibaba**
-  - [#4911](https://github.com/alibaba/spring-ai-alibaba/pull/4911) — Restore lifecycle error notifications for streaming nodes.
-  - [#4925](https://github.com/alibaba/spring-ai-alibaba/pull/4925) — Preserve failing node attribution in streaming error callbacks.
-
-- **MaxKB**
-  - [#5280](https://github.com/1Panel-dev/MaxKB/pull/5280) — Mitigate XSS risks in exported chat HTML.
+[**Selected Contributions & Technical Portfolio →**](https://github.com/aravelo7/OpenSource-Portfolio)
